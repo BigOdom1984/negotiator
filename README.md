@@ -1,7 +1,6 @@
 # Negotiator
 
-A planning app that carries your prepared words across a
-language line — in either direction.
+Negotiator is a meeting-preparation app that helps you prepare what to say in your own language and present it in another language.
 
 You plan an engagement in your own language: the questions you
 will ask, the points you need covered, the answers to what the
@@ -23,3 +22,17 @@ Platforms: Android · iOS
 Category: business — productivity, language
 Speech: the TTS Universal module (premium voices, every
 language, offline).
+
+## Product description and features
+
+**Product description:** Meeting-preparation app that helps users prepare questions, key points and answers in their own language, then present them in another language.
+
+**Features and capabilities:**
+- Templates for common meetings such as sourcing, legal discussions, buying a car, banking and weddings.
+- Prepare questions, discussion points and answers before the meeting.
+- Opening message that explains the prepared agenda in the other party's language.
+- One-tap text-to-speech playback for each prepared paragraph.
+- Content is written and translated ahead of time rather than translated live during the meeting.
+- Android and iOS are the planned platforms.
+
+**Status:** Specification stage. The README describes intended functionality; a working app build is not verified.
