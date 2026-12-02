@@ -4,8 +4,8 @@
 
 ## Shared rules
 
-- Every Book begins with the required universal **Opening** paragraph from SPEC.md, spoken first and translated ahead of the meeting.
-- The 21 Topics below are preparation prompts. Paragraphs remain blank until the user writes them.
+- Every Book begins with the required universal **Opening** as its first Topic, spoken first and translated ahead of the meeting.
+- Each Book then contains 21 subject-specific preparation Topics. Paragraphs remain blank until the user writes them.
 - Each topic declares a stable field type. Identifiers are text, never numeric. Currency fields retain currency code and decimal precision.
 - Sensitive fields are optional and should ask only for information the user chooses to disclose. Do not request passwords, full payment-card numbers, full bank credentials, government ID numbers or unnecessary medical details.
 - Photos/documents are references to user-selected files, not copied into generated text automatically.
@@ -18,8 +18,15 @@
 
 **Purpose:** Help the user organize facts and questions before speaking with a qualified legal professional.
 
+**Opening — first Topic, always spoken first:**
+
+> "I have taken the time to outline a few things, and I am using this application to translate my ideas into your language, to make things go smoother and easier to understand for both of us. Please listen completely to the prompts — they will give you a very good understanding of what I want to accomplish today. Thank you."
+
+The user may edit this introduction like any other Paragraph. The app prepares the user's-language version and its target-language translation ahead of the meeting; Speak mode presents it first.
+
 | # | Topic | Guiding question | Field type |
 |---:|---|---|---|
+| Opening | Opening | Use the required introduction above; edit it in your language before the meeting. | Paragraph (editable master + target translation) |
 | 1 | Main issue | What do you want the legal professional to help you understand or resolve? | Long text |
 | 2 | Desired outcome | What outcome would you consider acceptable? | Long text |
 | 3 | People and organizations | Which people or organizations are directly involved? | Long text |
@@ -51,8 +58,15 @@
 
 **Purpose:** Prepare to evaluate and negotiate a vehicle purchase with a dealer or private seller.
 
+**Opening — first Topic, always spoken first:**
+
+> "I have taken the time to outline a few things, and I am using this application to translate my ideas into your language, to make things go smoother and easier to understand for both of us. Please listen completely to the prompts — they will give you a very good understanding of what I want to accomplish today. Thank you."
+
+The user may edit this introduction like any other Paragraph. The app prepares the user's-language version and its target-language translation ahead of the meeting; Speak mode presents it first.
+
 | # | Topic | Guiding question | Field type |
 |---:|---|---|---|
+| Opening | Opening | Use the required introduction above; edit it in your language before the meeting. | Paragraph (editable master + target translation) |
 | 1 | Vehicle sought | What year, make, model and trim are you considering? | Text |
 | 2 | Vehicle identity | What VIN or stock identifier is listed? | Text |
 | 3 | Asking price | What advertised price is shown, and in what currency? | Currency |
@@ -84,8 +98,15 @@
 
 **Purpose:** Prepare for a meeting about mortgage financing, property purchase or major property-related banking.
 
+**Opening — first Topic, always spoken first:**
+
+> "I have taken the time to outline a few things, and I am using this application to translate my ideas into your language, to make things go smoother and easier to understand for both of us. Please listen completely to the prompts — they will give you a very good understanding of what I want to accomplish today. Thank you."
+
+The user may edit this introduction like any other Paragraph. The app prepares the user's-language version and its target-language translation ahead of the meeting; Speak mode presents it first.
+
 | # | Topic | Guiding question | Field type |
 |---:|---|---|---|
+| Opening | Opening | Use the required introduction above; edit it in your language before the meeting. | Paragraph (editable master + target translation) |
 | 1 | Meeting objective | What decision or information do you need from the banker? | Long text |
 | 2 | Property | What type of property are you considering? | Choice |
 | 3 | Property location | What address or listing reference identifies the property? | Text |
@@ -117,8 +138,15 @@
 
 **Purpose:** Prepare a supplier or manufacturing discussion, from prototype through production and delivery.
 
+**Opening — first Topic, always spoken first:**
+
+> "I have taken the time to outline a few things, and I am using this application to translate my ideas into your language, to make things go smoother and easier to understand for both of us. Please listen completely to the prompts — they will give you a very good understanding of what I want to accomplish today. Thank you."
+
+The user may edit this introduction like any other Paragraph. The app prepares the user's-language version and its target-language translation ahead of the meeting; Speak mode presents it first.
+
 | # | Topic | Guiding question | Field type |
 |---:|---|---|---|
+| Opening | Opening | Use the required introduction above; edit it in your language before the meeting. | Paragraph (editable master + target translation) |
 | 1 | Product | What product, component or service are you sourcing? | Text |
 | 2 | Product specification | Which technical specifications, drawings or samples define the requirement? | File references |
 | 3 | Intended use | What must the product do, and in what operating environment? | Long text |
@@ -150,8 +178,15 @@
 
 **Purpose:** Help the user prepare a clear account and questions for a licensed healthcare professional.
 
+**Opening — first Topic, always spoken first:**
+
+> "I have taken the time to outline a few things, and I am using this application to translate my ideas into your language, to make things go smoother and easier to understand for both of us. Please listen completely to the prompts — they will give you a very good understanding of what I want to accomplish today. Thank you."
+
+The user may edit this introduction like any other Paragraph. The app prepares the user's-language version and its target-language translation ahead of the meeting; Speak mode presents it first.
+
 | # | Topic | Guiding question | Field type |
 |---:|---|---|---|
+| Opening | Opening | Use the required introduction above; edit it in your language before the meeting. | Paragraph (editable master + target translation) |
 | 1 | Appointment goal | What do you most need help with at this appointment? | Long text |
 | 2 | Main concern | What symptom, concern or health question do you want to discuss? | Long text |
 | 3 | Onset | When did it begin, and was the onset sudden or gradual? | Date + choice |
@@ -183,8 +218,15 @@
 
 **Purpose:** Prepare to evaluate and negotiate a residential rental with a landlord or property manager.
 
+**Opening — first Topic, always spoken first:**
+
+> "I have taken the time to outline a few things, and I am using this application to translate my ideas into your language, to make things go smoother and easier to understand for both of us. Please listen completely to the prompts — they will give you a very good understanding of what I want to accomplish today. Thank you."
+
+The user may edit this introduction like any other Paragraph. The app prepares the user's-language version and its target-language translation ahead of the meeting; Speak mode presents it first.
+
 | # | Topic | Guiding question | Field type |
 |---:|---|---|---|
+| Opening | Opening | Use the required introduction above; edit it in your language before the meeting. | Paragraph (editable master + target translation) |
 | 1 | Rental objective | What type of home and rental arrangement are you seeking? | Text |
 | 2 | Property | What address or listing identifies the property? | Text |
 | 3 | Move-in date | When do you want the tenancy to begin? | Date |
