@@ -15,8 +15,9 @@ translated live; everything is written and translated ahead of
 time, when there is time to get it right.
 
 Status: 0.0.0 — specification stage. See SPEC.md for the full
-specification, BUILD.md for the build guide, and SUGGESTIONS.md
-for what might come later.
+specification and TEMPLATES/BOOKS-02-07.md for the six audited
+question-only template books. Templates remain draft content, not
+implemented UI or translated speech.
 
 Platforms: Android · iOS
 Category: business — productivity, language
